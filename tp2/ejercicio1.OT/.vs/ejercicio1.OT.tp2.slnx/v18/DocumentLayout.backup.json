@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\Documents\\trabajos samy\\tp1-profe marcelo cano-proyecto\\trabajo practico n2\\ejercicio1.OT.tp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F42D6B0-CF61-12DC-8A1D-40043E76367D}|ejercicio1.OT.tp2\\ejercicio1.OT.tp2.csproj|c:\\users\\usuario\\documents\\trabajos samy\\tp1-profe marcelo cano-proyecto\\trabajo practico n2\\ejercicio1.ot.tp2\\ejercicio1.ot.tp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F42D6B0-CF61-12DC-8A1D-40043E76367D}|ejercicio1.OT.tp2\\ejercicio1.OT.tp2.csproj|solutionrelative:ejercicio1.ot.tp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Documents\\trabajos samy\\tp1-profe marcelo cano-proyecto\\trabajo practico n2\\ejercicio1.OT.tp2\\ejercicio1.OT.tp2\\Program.cs",
+              "RelativeDocumentMoniker": "ejercicio1.OT.tp2\\Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\Documents\\trabajos samy\\tp1-profe marcelo cano-proyecto\\trabajo practico n2\\ejercicio1.OT.tp2\\ejercicio1.OT.tp2\\Program.cs",
+              "RelativeToolTip": "ejercicio1.OT.tp2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T20:22:53.942Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

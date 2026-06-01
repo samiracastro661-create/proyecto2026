@@ -1,0 +1,14 @@
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\bin\Debug\net10.0\ejercicio4.exe
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\bin\Debug\net10.0\ejercicio4.deps.json
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\bin\Debug\net10.0\ejercicio4.runtimeconfig.json
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\bin\Debug\net10.0\ejercicio4.dll
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\bin\Debug\net10.0\ejercicio4.pdb
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ejercicio4.GeneratedMSBuildEditorConfig.editorconfig
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ejercicio4.AssemblyInfoInputs.cache
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ejercicio4.AssemblyInfo.cs
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ejercicio4.csproj.CoreCompileInputs.cache
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ejercicio4.dll
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\refint\ejercicio4.dll
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ejercicio4.pdb
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ejercicio4.genruntimeconfig.cache
+D:\proyecto2026\tp4\ejercicio4\ejercicio4\obj\Debug\net10.0\ref\ejercicio4.dll

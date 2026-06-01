@@ -1,0 +1,14 @@
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\bin\Debug\net10.0\ejercicio6.tp3.exe
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\bin\Debug\net10.0\ejercicio6.tp3.deps.json
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\bin\Debug\net10.0\ejercicio6.tp3.runtimeconfig.json
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\bin\Debug\net10.0\ejercicio6.tp3.dll
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\bin\Debug\net10.0\ejercicio6.tp3.pdb
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ejercicio6.tp3.GeneratedMSBuildEditorConfig.editorconfig
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ejercicio6.tp3.AssemblyInfoInputs.cache
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ejercicio6.tp3.AssemblyInfo.cs
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ejercicio6.tp3.csproj.CoreCompileInputs.cache
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ejercicio6.tp3.dll
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\refint\ejercicio6.tp3.dll
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ejercicio6.tp3.pdb
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ejercicio6.tp3.genruntimeconfig.cache
+D:\tp1-profe marcelo cano-proyecto\trabajo practico n3\ejercicio6.tp3\ejercicio6.tp3\obj\Debug\net10.0\ref\ejercicio6.tp3.dll

@@ -1,0 +1,14 @@
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\bin\Debug\net10.0\ejercicio7.exe
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\bin\Debug\net10.0\ejercicio7.deps.json
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\bin\Debug\net10.0\ejercicio7.runtimeconfig.json
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\bin\Debug\net10.0\ejercicio7.dll
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\bin\Debug\net10.0\ejercicio7.pdb
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ejercicio7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ejercicio7.AssemblyInfoInputs.cache
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ejercicio7.AssemblyInfo.cs
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ejercicio7.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ejercicio7.dll
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\refint\ejercicio7.dll
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ejercicio7.pdb
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ejercicio7.genruntimeconfig.cache
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\ejercicio7\ejercicio7\obj\Debug\net10.0\ref\ejercicio7.dll

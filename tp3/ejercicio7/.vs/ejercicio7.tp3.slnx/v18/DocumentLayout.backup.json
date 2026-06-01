@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\tp1-profe marcelo cano-proyecto\\trabajo practico n3\\ejercicio7.tp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4625609D-C0D2-42BB-A1BB-AF907C5FD34C}|ejercicio7.tp3\\ejercicio7.tp3.csproj|d:\\tp1-profe marcelo cano-proyecto\\trabajo practico n3\\ejercicio7.tp3\\ejercicio7.tp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4625609D-C0D2-42BB-A1BB-AF907C5FD34C}|ejercicio7.tp3\\ejercicio7.tp3.csproj|solutionrelative:ejercicio7.tp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\tp1-profe marcelo cano-proyecto\\trabajo practico n3\\ejercicio7.tp3\\ejercicio7.tp3\\Program.cs",
+              "RelativeDocumentMoniker": "ejercicio7.tp3\\Program.cs",
+              "ToolTip": "D:\\tp1-profe marcelo cano-proyecto\\trabajo practico n3\\ejercicio7.tp3\\ejercicio7.tp3\\Program.cs",
+              "RelativeToolTip": "ejercicio7.tp3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T17:07:29.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

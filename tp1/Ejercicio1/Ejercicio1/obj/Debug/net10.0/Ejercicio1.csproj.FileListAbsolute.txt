@@ -1,0 +1,28 @@
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.exe
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.deps.json
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.runtimeconfig.json
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.dll
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.pdb
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.AssemblyInfoInputs.cache
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.AssemblyInfo.cs
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.dll
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\refint\Ejercicio1.dll
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.pdb
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.genruntimeconfig.cache
+C:\Users\usuario\Documents\trabajos samy\TRABAJOS CANO\Ejercicio1\Ejercicio1\obj\Debug\net10.0\ref\Ejercicio1.dll
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.exe
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.deps.json
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.runtimeconfig.json
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.dll
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\bin\Debug\net10.0\Ejercicio1.pdb
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.AssemblyInfoInputs.cache
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.AssemblyInfo.cs
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.dll
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\refint\Ejercicio1.dll
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.pdb
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\Ejercicio1.genruntimeconfig.cache
+C:\Users\Samy\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n1\Ejercicio1\Ejercicio1\obj\Debug\net10.0\ref\Ejercicio1.dll

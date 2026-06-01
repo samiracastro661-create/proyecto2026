@@ -1,0 +1,14 @@
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\bin\Debug\net10.0\ejercicio1.OT.tp2.exe
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\bin\Debug\net10.0\ejercicio1.OT.tp2.deps.json
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\bin\Debug\net10.0\ejercicio1.OT.tp2.runtimeconfig.json
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\bin\Debug\net10.0\ejercicio1.OT.tp2.dll
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\bin\Debug\net10.0\ejercicio1.OT.tp2.pdb
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ejercicio1.OT.tp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ejercicio1.OT.tp2.AssemblyInfoInputs.cache
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ejercicio1.OT.tp2.AssemblyInfo.cs
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ejercicio1.OT.tp2.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ejercicio1.OT.tp2.dll
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\refint\ejercicio1.OT.tp2.dll
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ejercicio1.OT.tp2.pdb
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ejercicio1.OT.tp2.genruntimeconfig.cache
+C:\Users\usuario\Documents\trabajos samy\tp1-profe marcelo cano-proyecto\trabajo practico n2\ejercicio1.OT.tp2\ejercicio1.OT.tp2\obj\Debug\net10.0\ref\ejercicio1.OT.tp2.dll
