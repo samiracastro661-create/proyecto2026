@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\proyecto2026\\tp7\\ejercicio1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BEF20DF6-FA82-40F9-8BB1-4DA7DBAE66B6}|ejercicio1\\ejercicio1.csproj|d:\\proyecto2026\\tp7\\ejercicio1\\ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEF20DF6-FA82-40F9-8BB1-4DA7DBAE66B6}|ejercicio1\\ejercicio1.csproj|solutionrelative:ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D14A756F-C9AC-DD4F-3CD4-8CED59BEFAA6}|ejercicio1\\ejercicio1.csproj|d:\\proyecto2026\\tp7\\ejercicio1\\ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D14A756F-C9AC-DD4F-3CD4-8CED59BEFAA6}|ejercicio1\\ejercicio1.csproj|solutionrelative:ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,9 +24,9 @@
               "RelativeDocumentMoniker": "ejercicio1\\Program.cs",
               "ToolTip": "D:\\proyecto2026\\tp7\\ejercicio1\\ejercicio1\\Program.cs",
               "RelativeToolTip": "ejercicio1\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABLAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T14:06:42.291Z",
+              "WhenOpened": "2026-06-03T13:36:45.709Z",
               "EditorCaption": ""
             }
           ]

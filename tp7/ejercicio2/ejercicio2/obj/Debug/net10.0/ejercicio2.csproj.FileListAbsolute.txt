@@ -1,0 +1,15 @@
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\bin\Debug\net10.0\ejercicio2.exe
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\bin\Debug\net10.0\ejercicio2.deps.json
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\bin\Debug\net10.0\ejercicio2.runtimeconfig.json
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\bin\Debug\net10.0\ejercicio2.dll
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\bin\Debug\net10.0\ejercicio2.pdb
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.GeneratedMSBuildEditorConfig.editorconfig
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.AssemblyInfoInputs.cache
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.AssemblyInfo.cs
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.csproj.CoreCompileInputs.cache
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.sourcelink.json
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.dll
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\refint\ejercicio2.dll
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.pdb
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ejercicio2.genruntimeconfig.cache
+D:\proyecto2026\tp7\ejercicio2\ejercicio2\obj\Debug\net10.0\ref\ejercicio2.dll

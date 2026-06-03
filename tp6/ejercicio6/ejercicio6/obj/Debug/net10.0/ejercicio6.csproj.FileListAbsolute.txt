@@ -1,0 +1,15 @@
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\bin\Debug\net10.0\ejercicio6.exe
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\bin\Debug\net10.0\ejercicio6.deps.json
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\bin\Debug\net10.0\ejercicio6.runtimeconfig.json
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\bin\Debug\net10.0\ejercicio6.dll
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\bin\Debug\net10.0\ejercicio6.pdb
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.GeneratedMSBuildEditorConfig.editorconfig
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.AssemblyInfoInputs.cache
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.AssemblyInfo.cs
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.csproj.CoreCompileInputs.cache
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.sourcelink.json
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.dll
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\refint\ejercicio6.dll
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.pdb
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ejercicio6.genruntimeconfig.cache
+D:\proyecto2026\tp6\ejercicio6\ejercicio6\obj\Debug\net10.0\ref\ejercicio6.dll
